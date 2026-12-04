@@ -23,11 +23,11 @@
 
 ## Скриншоты выполнения
 
-### 1. Авторизованный агент и успешные сборки (`feature/add_reply` и `master`)
-![Успешные сборки в TeamCity](./1.png)
+### 1. Авторизованный агент сборки в TeamCity
+![Авторизованный агент в TeamCity](./1.png)
 
-### 2. Собранный артефакт `plaindoll-0.0.2.jar` во вкладке Artifacts в TeamCity
-![Артефакты сборки в TeamCity](./2.png)
+### 2. Успешные сборки по веткам (`feature/add_reply` и `master`)
+![Список сборок в TeamCity](./2.png)
 
-### 3. Опубликованный артефакт в репозитории `maven-releases` в Nexus
-![Артефакт в Nexus](./3.png)
+### 3. Собранный артефакт `plaindoll-0.0.2.jar` во вкладке Artifacts в TeamCity
+![Артефакты сборки в TeamCity](./3.png)
